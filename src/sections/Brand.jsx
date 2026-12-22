@@ -138,7 +138,7 @@ export function Packing() {
     <section className="pack" ref={root} aria-label="Packed for you">
       <div className="pack-view">
         <p className="pack-a">Baked. Topped. Ready.</p>
-        <p className="pack-b"><span className="ln"><span>Lid on, fork in,</span></span><span className="ln"><span>out the door.</span></span></p>
+        <p className="pack-b"><span className="ln"><span>Lid on, fork in,</span></span>{' '}<span className="ln"><span>out the door.</span></span></p>
         <div className="pack-tub">
           <Photo className="pack-open" name="tub-nut9" w={840} small={360} sizes="60vmin" alt="An open Nutella brownie tub" />
           <Photo className="pack-lid" name="tub-lid" w={860} small={360} sizes="60vmin" alt="The same size tub with its clear lid on and a wooden fork on top" />

@@ -140,7 +140,7 @@ export function Drizzle() {
       <div className="drizzle-view">
         <p className="drizzle-before">Then, the drizzle.</p>
         <canvas ref={canvas} aria-hidden="true" />
-        <p className="drizzle-after"><span className="ln"><span>One bite is</span></span><span className="ln"><span>never enough.</span></span></p>
+        <p className="drizzle-after"><span className="ln"><span>One bite is</span></span>{' '}<span className="ln"><span>never enough.</span></span></p>
       </div>
     </section>
   )

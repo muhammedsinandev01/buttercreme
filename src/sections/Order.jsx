@@ -99,7 +99,7 @@ export function Order() {
             )}
             <div className="field">
               <label htmlFor="f-date">Needed on <i>optional</i></label>
-              <input id="f-date" type="date" min={first} value={form.date} onChange={set('date')} aria-invalid={!!bad('date')} aria-describedby="e-date h-date" />
+              <input id="f-date" type="date" min={first} value={form.date} onChange={set('date')} aria-invalid={!!bad('date')} aria-describedby={ahead ? 'e-date h-date' : 'e-date'} />
               <p className="err" id="e-date">{bad('date')}</p>
               {ahead && <p className="field-hint" id="h-date">{ahead}</p>}
             </div>

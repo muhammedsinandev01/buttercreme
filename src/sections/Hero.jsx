@@ -125,7 +125,7 @@ export function Hero() {
         </div>
         <div className="hero-intro">
           <h2>
-            <span className="ln"><span>A tub of brownies,</span></span>
+            <span className="ln"><span>A tub of brownies,</span></span>{' '}
             <span className="ln"><span>held out to you.</span></span>
           </h2>
           <p>Buttercreme is a home bakery in Taliparamba, Kannur. We make brownies, cakes, cookies and donuts by hand, and we start yours once you’ve ordered it.</p>

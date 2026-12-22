@@ -42,7 +42,7 @@ export const signatures = [
   { id: 'nutella-ferrero', em: 6.5, bg: '#c08438', tone: 'light', line: 'Split Ferrero Rocher, hazelnut side up.' },
   { id: 'choco-truffle', em: 6.1, bg: '#26120b', tone: 'dark', line: 'Ganache poured until it pools.' },
   { id: 'kinder', em: 3.1, bg: '#eddcb6', tone: 'light', line: 'White and milk chocolate, feathered together.' },
-  { id: 'kinder-bueno', em: 5.75, bg: '#d3aa6c', tone: 'light', line: 'Broken Bueno on piped white chocolate.' },
+  { id: 'kinder-bueno', em: 6.1, bg: '#d3aa6c', tone: 'light', line: 'Broken Bueno on piped white chocolate.' },
 ]
 
 /* Made to order, seen on the client's Instagram. No price supplied, so each one is

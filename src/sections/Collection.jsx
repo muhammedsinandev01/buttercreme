@@ -8,7 +8,7 @@ import { Tub } from '../components/ui'
 const STEP = 46 // degrees between tubs on the wheel
 const SET = signatures.map((s) => ({ ...s, p: byId[s.id] }))
 
-const from = (p) => Math.min(...p.sizes.map((s) => s.price))
+const cheapest = (p) => p.sizes.reduce((a, s) => (s.price < a.price ? s : a))
 const defaultSize = (p) => Math.max(0, p.sizes.findIndex((s) => s.label === '250 g'))
 
 /* Scene four, the collection. Five tubs on a turntable. */
@@ -53,16 +53,21 @@ export function Collection() {
           ))}
         </div>
         <div className="collect-info">
-          {SET.map((s, i) => (
-            <div key={s.id} className={'info' + (i === at ? ' on' : '')} inert={!still && i !== at}>
-              <h3>{s.p.name}</h3>
-              <p>{s.line}</p>
-              <button type="button" className="btn" onClick={() => add(s.id, defaultSize(s.p), 1, imgs.current[i])}>
-                Add 250 g, {rupees(s.p.sizes[defaultSize(s.p)].price)}
-              </button>
-              {s.p.sizes.length > 1 && <small>From {rupees(from(s.p))} for 150 g</small>}
-            </div>
-          ))}
+          {SET.map((s, i) => {
+            const size = s.p.sizes[defaultSize(s.p)], low = cheapest(s.p)
+            return (
+              <div key={s.id} className={'info' + (i === at ? ' on' : '')} inert={!still && i !== at}>
+                {/* Without the turntable, each tub sits on its own card, above its name. */}
+                {still && <Tub product={s.p} sizes="(max-width:760px) 45vw, 20vw" />}
+                <h3>{s.p.name}</h3>
+                <p>{s.line}</p>
+                <button type="button" className="btn" onClick={() => add(s.id, defaultSize(s.p), 1, imgs.current[i])}>
+                  Add {size.label}, {rupees(size.price)}
+                </button>
+                {low !== size && <small>From {rupees(low.price)} for {low.label}</small>}
+              </div>
+            )
+          })}
         </div>
       </div>
     </section>
