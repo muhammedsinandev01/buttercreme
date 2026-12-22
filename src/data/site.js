@@ -9,7 +9,7 @@ export const site = {
   // The site's public address once it has one, e.g. 'https://buttercreme.in/'.
   // Used at build time for link previews (WhatsApp, Instagram, Facebook), the
   // canonical link, Google's business details and sitemap.xml.
-  url: '',
+  url: 'https://buttercreme.vercel.app/',
 
   // WhatsApp number in full international format, digits only. Example: 91XXXXXXXXXX
   // While empty, the order button opens WhatsApp with the message written and the
